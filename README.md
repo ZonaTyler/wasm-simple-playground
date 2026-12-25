@@ -11,3 +11,11 @@ wasm project
 - Start the project and confirm it responds.
 - Make sure the required tooling is available on your PATH.
 <!-- /docs:getting-started:230ef740 -->
+
+<!-- docs:contributing:4764e9e8 -->
+## Contributing
+
+Please open an issue before starting a large change to wasm-simple-playground.
+
+- Be responsive to review comments.
+<!-- /docs:contributing:4764e9e8 -->
